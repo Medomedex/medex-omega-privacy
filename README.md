@@ -4,7 +4,7 @@ This repository contains a static **draft** privacy policy for the MEDEX OMEGA A
 
 ## Before publication
 
-The developer must verify the app's actual data practices and complete every “Developer review” item in `index.html`, including a working privacy contact, deletion method, and effective date. Review the completed policy and Google Play Data safety disclosures against current Google Play requirements and applicable privacy laws; this draft does not establish compliance.
+The developer must verify the remaining app data practices and complete every “Developer review” item in `index.html`, including backend retention and logging, international transfers, microphone processing, and applicable legal bases. Review the completed policy and Google Play Data safety disclosures against current Google Play requirements and applicable privacy laws; this draft does not establish compliance.
 
 ## Preview locally
 
